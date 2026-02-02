@@ -1,0 +1,7 @@
+{
+  "name": "LigaMaster - Futbol Turnirlari Boshqaruv Tizimi",
+  "description": "Mahalliy futbol turnirlari, akademiyalar va maktab ligalari uchun professional boshqaruv tizimi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
